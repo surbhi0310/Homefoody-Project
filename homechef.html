@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Chefs</title>
+  <link rel="stylesheet" href="home_chefs.css">
+  <style>
+  body{
+    font-family: Arial, sans-serif;
+    background:#f7f7f7;
+    padding:30px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.chef-card{
+    background:#fff;
+    margin-bottom:25px;
+    display:flex;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.chef-card img{
+    width:40%;
+    object-fit:cover;
+}
+
+.details{
+    padding:20px;
+    width:60%;
+}
+
+.details h2{
+    margin-bottom:8px;
+    color:#333;
+}
+.buttons button{
+    margin-right:8px;
+    margin-top:12px;
+    padding:8px 14px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    color:white;
+}
+
+.call{ background: orange; }
+.chat{ background: green; }
+.enquiry{ background: black; }
+.direction{ background: blue; }
+</style>
+</head>
+<body>
+
+<h1 class="title">Home Chefs Near You</h1>
+
+<div class="chef-card">
+    <img src="surbhi.jpg" alt="">
+    <div class="details">
+        <h2>Surbhi Masterchef</h2>
+        <p>North Indian, Punjabi</p>
+        <p>56A, AMBEDKAR MARG, NEW DELHI</p>
+        <div class="buttons">
+            <button class="call">Call Now</button>
+            <button class="chat">Chat</button>
+        <!----    <button class="enquiry">Send Enquiry</button>
+            <button class="direction">Direction</button>-->
+        </div>
+    </div>
+</div>
+</body>
+</html>
